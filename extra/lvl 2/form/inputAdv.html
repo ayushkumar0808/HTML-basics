@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/submit" method="POST">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br>
+        <button type="submit">Submit</button> 
+    </form>
+
+        <hr>
+        <form>
+            <label for="options">Choose an option:</label>  
+            <select name="options" id="options">
+                <option value="option1">Option 1</option>
+                <option value="option2">Option 2</option>
+                <option value="option3">Option 3</option>
+            </select>
+            <button type="submit">Submit Option</button>
+        </form>
+
+        <hr>
+        <form>
+            <textarea name="message" rows="4" cols="50" placeholder="Enter your message here...">HI...</textarea>
+            <br>
+            <button type="submit">Submit Message</button>
+        </form> 
+</body>
+</html>
